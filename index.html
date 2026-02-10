@@ -1,0 +1,31 @@
+<html lang="pl">
+    <head>
+        <meta charset="utf-8">
+        <title>Fryzjerstwo</title>
+        <style>
+            body {text-align: center;}
+        </style>
+    </head>
+    <body>
+        <script>
+            function odkryj() {
+                let cena = 0;
+
+                if (document.getElementById("krotkie").checked) {cena = 25;}
+                if (document.getElementById("srednie").checked) {cena = 30;}
+                if (document.getElementById("poldlugie").checked) {cena = 40;}
+                if (document.getElementById("dlugie").checked) {cena = 50;}
+
+                let wynik = document.getElementById("wynik");
+                wynik.innerHTML = "cena promocyjna:" + cena;
+            }
+        </script>
+        <h1>PROMOCJA!</h1>
+            <input type="radio" id="krotkie"> Krótkie <br>
+            <input type="radio" id="srednie"> Średnie <br>
+            <input type="radio" id="poldlugie"> Półdługie <br>
+            <input type="radio" id="dlugie"> Długie <br>
+            <button onclick="odkryj()">Odkryj promocję</button>
+        <p id="wynik"></p>
+    </body>
+</html>
